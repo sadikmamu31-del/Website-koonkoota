@@ -225,3 +225,963 @@ footer {
     }
 }
 
+
+
+/* STYLE GABAABAA WEBSITE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    color: #222;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background: #123c69;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #0b2545;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc66;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* TITLES */
+
+h2 {
+    color: #123c69;
+    margin: 25px 0 15px;
+}
+
+h3 {
+    color: #d52e37;
+    margin-bottom: 10px;
+}
+
+/* CARDS */
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.card p {
+    margin-bottom: 10px;
+}
+
+/* FRENCH */
+
+.french {
+    color: #d52e37;
+    font-weight: bold;
+}
+
+/* OROMO */
+
+.oromo {
+    color: #087fc3;
+    font-weight: bold;
+}
+
+/* ROAD SIGNS */
+
+.sign {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b2545;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    color: #222;
+    line-height: 1.7;
+}
+
+/* HEADER html*/
+
+header {
+    background: hsl(192, 80%, 52%);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #0760ccd8;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc66;
+}
+
+/* MAIN */
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* TITLES */
+
+h2 {
+    color: #123c69;
+    margin: 30px 0 10px;
+    border-bottom: 3px solid #d52e37;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #d52e37;
+    margin-bottom: 10px;
+}
+
+/* CARDS */
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 18px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000012;
+    border-left: 5px solid #123c69;
+}
+
+.card p {
+    margin-bottom: 10px;
+}
+
+/* OROMO */
+
+.oromo {
+    color: #087fc3;
+    font-weight: bold;
+}
+
+/* FRENCH */
+
+.french {
+    color: #d52e37;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b2545;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        padding: 10px 5px;
+    }
+
+    nav a {
+        display: inline-block;
+        font-size: 13px;
+        margin: 5px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+}
+
+
+
+/* COURSES SECTION */
+
+.courses {
+    padding: 50px 7%;
+    background-color: #f1f4f8;
+}
+
+.courses h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #123c69;
+    border: none;
+}
+
+.intro {
+    text-align: center;
+    color: #555;
+    margin-bottom: 35px;
+}
+
+
+/* CARD CONTAINER */
+
+.course-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+
+/* CARD DESIGN */
+
+.course-card {
+
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    border-top: 5px solid #123c69;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+
+}
+
+
+/* CARD HOVER */
+
+.course-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+}
+
+
+/* NUMBER */
+
+.card-number {
+
+    background-color: #123c69;
+
+    color: white;
+
+    width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* TITLE */
+
+.course-card h3 {
+
+    color: #123c69;
+
+    font-size: 20px;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* OROMO */
+
+.course-card .oromo {
+
+    color: #087fc3;
+
+    font-weight: bold;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* DESCRIPTION */
+
+.course-card p {
+
+    line-height: 1.7;
+
+}
+
+
+/* BUTTON */
+
+.course-card a {
+
+    display: inline-block;
+
+    background-color: #123c69;
+
+    color: white;
+
+    padding: 11px 18px;
+
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    margin-top: 18px;
+
+    transition: 0.3s;
+
+}
+
+
+.course-card a:hover {
+
+    background-color: #087fc3;
+
+}
+
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .course-container {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .course-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .courses {
+
+        padding: 30px 15px;
+
+    }
+
+}
+
+
+
+
+
+
+/* SIGNALISATION ROUTIERE */
+
+.road-header {
+    background: #db3341;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.road-header h1 {
+    font-size: 32px;
+}
+
+.road-nav {
+    background: #641126;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.road-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.road-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.road-container h2 {
+    text-align: center;
+    color: #123c69;
+    border: none;
+    font-size: 30px;
+}
+
+.road-intro {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #555;
+}
+
+.road-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.road-card {
+    background: rgb(207, 22, 198);
+    padding: 25px;
+    border-radius: 15px;
+    border-top: 5px solid #280baa;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.road-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.road-card span {
+    display: inline-flex;
+    background: #123c69;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.road-card h3 {
+    color: #123c69;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.road-card p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.road-card p:first-of-type {
+    color: #087fc3;
+    font-weight: bold;
+}
+
+.road-card a {
+    display: inline-block;
+    background: #123c69;
+    color: white;
+    text-decoration: none;
+    padding: 12px 17px;
+    border-radius: 7px;
+    margin-top: 10px;
+}
+
+.road-card a:hover {
+    background: #087fc3;
+}
+
+.road-footer {
+    background: #0b2545;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .road-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .road-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .road-header h1 {
+        font-size: 24px;
+    }
+
+    .road-nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+}
+
+
+
+
+
+/* DANGER PAGE */
+
+.danger-header {
+    background: #123c69;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+.danger-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.danger-container h2 {
+    color: #123c69;
+    text-align: center;
+    border: none;
+    font-size: 30px;
+}
+
+.danger-container > p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.danger-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.danger-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.danger-card:hover {
+    transform: translateY(-6px);
+}
+
+.danger-card img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.danger-card h3 {
+    color: #123c69;
+    margin-bottom: 10px;
+}
+
+.danger-card p {
+    line-height: 1.6;
+}
+
+.danger-card .oromo {
+    color: #087fc3;
+    font-weight: bold;
+}
+
+.back-button {
+    text-align: center;
+    margin: 40px;
+}
+
+.back-button a {
+    background: #123c69;
+    color: white;
+    padding: 13px 22px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+@media (max-width: 850px) {
+
+    .danger-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .danger-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+```css
+/* ============================= */
+/* CARD 02 - INTERSECTIONS */
+/* ============================= */
+
+.danger-header {
+    background: linear-gradient(135deg, #123c69, #087fc3);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.danger-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.danger-header h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.danger-header p {
+    font-size: 17px;
+}
+
+
+/* NAVIGATION */
+
+.road-nav {
+    background-color: #102a43;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 16px;
+}
+
+.road-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.road-nav a:hover {
+    color: #ffd166;
+}
+
+
+/* MAIN CONTAINER */
+
+.danger-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.danger-container h2 {
+    text-align: center;
+    color: #123c69;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.danger-container > p {
+    text-align: center;
+    line-height: 1.8;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.oromo {
+    color: #087fc3;
+    font-weight: bold;
+}
+
+
+/* CARDS GRID */
+
+.danger-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+
+/* INDIVIDUAL CARD */
+
+.danger-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+    border: 1px solid #e5e5e5;
+}
+
+.danger-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+}
+
+.danger-card img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.danger-card h3 {
+    color: #123c69;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.danger-card p {
+    line-height: 1.7;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+
+/* BACK BUTTON */
+
+.back-button {
+    text-align: center;
+    margin: 45px 0;
+}
+
+.back-button a {
+    display: inline-block;
+    background-color: #087fc3;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-button a:hover {
+    background-color: #123c69;
+}
+
+
+/* FOOTER */
+
+.road-footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .danger-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 560px) {
+
+    .danger-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .danger-header h1 {
+        font-size: 25px;
+    }
+
+    .danger-header h2 {
+        font-size: 20px;
+    }
+
+    .road-nav {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .danger-container {
+        padding: 12px;
+    }
+
+}
+
+
+.interdiction-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.10);
+    border-top: 3px solid #d52e37;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.interdiction-card h2 {
+    font-size: 18px;
+    color: #123b62;
+    margin: 10px 0;
+}
+
+.interdiction-card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.number {
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+.road-sign {
+    width: 65px;
+    height: 65px;
+    border: 5px solid red;
+    font-size: 30px;
+    margin: 15px auto;
+}
